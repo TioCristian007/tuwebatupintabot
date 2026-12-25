@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-25T01:46:12.681Z",
+  "lastRun": "2026-12-25T08:11:02.405Z",
   "sites": {
     "ejemplo.cl": {
-      "lastCheck": "2026-12-25T01:46:12.681Z",
+      "lastCheck": "2026-12-25T08:11:02.405Z",
       "isUp": false,
       "layer": "NIC_CHILE",
       "severity": "critical",
@@ -12,14 +12,14 @@
       ],
       "http": {
         "status": null,
-        "latencyMs": 36,
+        "latencyMs": 39,
         "viaCloudflare": false,
         "cfRay": null,
         "server": null
       },
       "ns": [],
       "nsOnCloudflare": false,
-      "failStreak": 2604,
+      "failStreak": 2605,
       "downSince": "2026-04-21T20:53:35.233Z",
       "alerted": true
     }
