@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-26T00:53:59.047Z",
+  "lastRun": "2026-12-26T06:56:53.654Z",
   "sites": {
     "ejemplo.cl": {
-      "lastCheck": "2026-12-26T00:53:59.047Z",
+      "lastCheck": "2026-12-26T06:56:53.654Z",
       "isUp": false,
       "layer": "NIC_CHILE",
       "severity": "critical",
@@ -19,7 +19,7 @@
       },
       "ns": [],
       "nsOnCloudflare": false,
-      "failStreak": 2608,
+      "failStreak": 2609,
       "downSince": "2026-04-21T20:53:35.233Z",
       "alerted": true
     }
